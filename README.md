@@ -6,7 +6,7 @@ My custom Claude skills.
 
 | Skill | What it does |
 |---|---|
-| [punchy-tweet-writer](punchy-tweet-writer/SKILL.md) | Writes, edits and remixes short social posts (X, Threads, short LinkedIn) in any person's voice so they read sharp and shareable. |
+| [punchy-tweet-writer](punchy-tweet-writer/README.md) | Writes, edits and remixes short social posts (X, Threads, short LinkedIn) in any person's voice so they read sharp and shareable. Six modes: Edit, Write, Mine (transcripts), Remix, Hook and Voice. [Full details](punchy-tweet-writer/README.md) |
 
 ## How to install a skill in Claude
 
