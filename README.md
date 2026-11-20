@@ -15,7 +15,7 @@
 
 A Claude skill that writes, edits and remixes short social posts (X/Twitter, Threads, short LinkedIn posts) in **anyone's voice**, so they read sharp, specific and worth sharing.
 
-It works for your own posts and for clients. The person's voice stays the same. The craft is what changes.
+
 
 ---
 
@@ -69,21 +69,6 @@ It also figures out the mode on its own from how you ask. "Make this hit harder"
 **Voice mode**: a filled-in voice profile (see `punchy-tweet-writer/references/voice-profile.md`).
 
 ---
-
-### How it makes posts punchier
-
-The skill follows rules taken from named sources, not guesses:
-
-- **Find the core first.** One idea per post (Heath brothers, *Made to Stick*).
-- **Pick an emotion before writing.** High-arousal feelings like awe, amusement and "finally someone said it" get shared. Sad and wistful don't (Berger & Milkman).
-- **Find the angle.** Reframe the scoreboard, counter-narrative, say the silent opinion, make people feel seen, story with a gap, challenge question.
-- **Deny an assumption the reader holds loosely** (Murray Davis, "That's Interesting!").
-- **Write the opinion underneath before the joke** (Judy Carter, Scott Dikkers of The Onion).
-- **Punch line tools**: Joe Toplyn's Punch Line Makers, Steven Wright-style twists, Seinfeld's naming trick, comic opposites, self-deprecation.
-- **Strongest word last**, cut setup fat, parallel lists, no explaining the punchline.
-- **Chunk down vague words** into things you can picture: a number, an action, a moment.
-- **Find fresh examples and new angles** with abstraction laddering (S.I. Hayakawa): go up to the pattern, come down to new real cases.
-- **Vary length and rhythm across a set** so versions don't read like a template.
 
 Every post is checked before you see it:
 
