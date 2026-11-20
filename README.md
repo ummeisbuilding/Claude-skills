@@ -1,8 +1,6 @@
-# Claude skills
 
-My custom Claude skills.
 
-## How to install a skill in Claude
+## How to install this(or any other) skill in Claude
 
 1. Download the skill's ZIP from the [`zips`](zips) folder.
 2. In Claude, go to **Customize > Skills**.
