@@ -27,6 +27,7 @@ A Claude skill that writes, edits and remixes short social posts (X/Twitter, Thr
 | **Write** | A topic, a story, an opinion or rough notes | 4–8 different posts, each with its own angle and shape (story, list, comparison, one-liner, challenge question…) |
 | **Mine** | A transcript, interview, podcast or YouTube video text | Posts pulled from the strongest lines in it, each with a takeaway for a stranger (not a retelling of the talk) |
 | **Remix** | A post that already did well, or any post + "different versions / same message, new words" | Fresh versions that keep every point of the original but use new words, new examples, new angles and different lengths |
+| **Rephrase** | A message + "say the same thing in different ways" | 6–10 versions of the exact same message, each carried a different way (analogy, a new name for the thing, a number you can picture, a contrast…), labelled by technique |
 | **Hook** | A post or idea + "give me hooks / first lines" | 3+ opening lines, each scored on benefit, relevance, credibility and effort, with a pick |
 | **Voice** | 3–5+ posts from one person + "learn my voice" | A voice profile (sentence length, casing, slang, values, how they open and close) for future posts |
 

@@ -83,6 +83,123 @@ Use this in every Remix where the draft makes a claim or uses examples. It's how
 4. Which real, well-known cases prove each answer? (fact-check every one)
 5. What does the reader do or realize at the end? (closer)
 
+## Say one message many ways: the rephrasing toolkit
+
+Use this when the person wants the SAME message said differently ("say the same thing in different ways", "use analogies", "other ways to say it"). Same core claim, different vehicle. This is not the place for new angles or new claims; if a version makes a new claim, it's a new angle and must be labelled as one (learned from a real miss, see Bad output Case 5).
+
+Each technique below has: what it is, why it works, the ORIGINAL examples from the people who named or used it, how to apply it, and the usual misuse. When you explain or show a technique to the person, use these original examples. Never illustrate a technique with an example you made up.
+
+### 1. High-concept pitch / schema tap (Chip and Dan Heath, *Made to Stick*, 2007, ch. 1)
+- **What:** explain a new thing by pointing at one or two things the reader already knows.
+- **Why it works:** the reader already holds a mental model (a "schema") of the familiar thing, so understanding is instant. The Heaths call high-concept pitches Hollywood's version of proverbs.
+- **Original examples:**
+  - *Alien* was pitched as "Jaws on a spaceship".
+  - *Speed* was pitched as "Die Hard on a bus".
+  - *13 Going on 30* was pitched as "Big for girls".
+  - The Heaths' pomelo: say it's like an oversized grapefruit with a thick, soft rind, and anyone can picture it.
+- **How:** "[new thing] is [known thing] in/for [new setting]".
+- **Misuse:** comparing to something the reader doesn't know (a niche film, an insider tool).
+
+### 2. Generative analogy (Donald Schön, "Generative metaphor", 1979; used by the Heaths)
+- **What:** a metaphor that tells people what to do or helps them invent, not just understand.
+- **Why it works:** it carries a whole set of behaviours and rules from one domain into another. Schön's phrase: it generates "new perceptions, explanations, and inventions".
+- **Original examples:**
+  - Disney calls its employees "cast members": they audition instead of interviewing, they're "onstage" in the park, and visitors are "guests" (Heaths).
+  - Schön's paintbrush: researchers at Arthur D. Little couldn't make a synthetic-bristle brush paint smoothly until someone said "a paintbrush is a kind of pump", which led to new bristle designs.
+  - The brain-as-a-computer metaphor, which gave psychologists "memory" and "processing" as ways to study the mind (cited in summaries of the Heaths' chapter).
+  - Counterexample from the Heaths: Subway's "sandwich artists". Staff follow exact instructions, so the label tells them nothing about how to act.
+- **How:** ask "if the reader took this literally, what would they do next?" If the answer is a useful action, it's generative.
+- **Misuse:** a flattering label that implies no behaviour.
+
+### 3. Rename the thing (Frank Luntz, *Words That Work*, 2007)
+- **What:** keep the thing, change its name so people picture something different.
+- **Why it works:** people react to the picture a word puts in their head. The book's subtitle: "It's not what you say, it's what people hear".
+- **Original examples:**
+  - "Estate tax" became "death tax". Luntz reports that only a narrow majority wanted to end the estate tax, but more than 70% wanted to end the "death tax".
+  - "Global warming" became "climate change" (his 2002 memo: "climate change" is "less frightening").
+  - "Drilling for oil" became "energy exploration"; he says 90% of people shown a photo of drilling said it looked like exploring.
+  - His 2019 climate list: use "cleaner, safer, healthier", lose "sustainable".
+- **How:** list the words the reader already uses for the thing, then find the word that makes them picture the consequence you mean.
+- **Misuse:** renaming to hide the truth. Critics, Jon Stewart among them, attacked "death tax" as misleading. Rename to clarify, never to mislead.
+
+### 4. Make it tangible (the Heaths' "Concrete" chapter; Steve Jobs)
+- **What:** turn an abstract number or spec into something the reader can see, hold or hear.
+- **Why it works:** the Heaths' "Velcro theory of memory": concrete details give the mind more hooks than abstractions.
+- **Original examples:**
+  - Steve Jobs at the iPod launch, Oct 2001: not "5GB of storage" but "1,000 songs in your pocket".
+  - CSPI's Art Silverman, 1992: 37g of saturated fat in a medium movie popcorn was shown as more fat than a bacon-and-eggs breakfast, a Big Mac and fries lunch and a steak dinner combined. It made national news and theatres changed their oil.
+  - Beyond War's bucket demo: one BB dropped in a metal bucket stood for the Hiroshima bomb, 10 for one nuclear submarine, then 5,000 poured in for the world's nuclear arsenal.
+- **How:** ask "what does this number look, feel or sound like in someone's day?"
+- **Misuse:** a vivid comparison that's mathematically wrong. Check it.
+
+### 5. Antithesis (Mark Forsyth, *The Elements of Eloquence*, 2013, ch. 3)
+- **What:** two opposites side by side, usually in the same grammar.
+- **Why it works:** contrast sharpens both halves, and matching structure is easy to process.
+- **Original examples:**
+  - Dickens: "It was the best of times, it was the worst of times" (Forsyth's lead example).
+  - Neil Armstrong, 1969: "one small step for [a] man, one giant leap for mankind".
+  - Alexander Pope, 1711: "To err is human; to forgive, divine".
+- **How:** find the two opposites inside the message and give each the same sentence shape.
+- **Misuse:** a fake opposite invented to knock down (the "it's not X, it's Y" AI tell).
+
+### 6. Chiasmus (Forsyth, ch. 24)
+- **What:** phrases arranged symmetrically, the second half reversing the first (A-B, B-A).
+- **Why it works:** the flip surprises and the repetition sticks. Forsyth notes that few presidents can resist it.
+- **Original examples:**
+  - John F. Kennedy, 1961: "Ask not what your country can do for you, ask what you can do for your country".
+  - Kennedy again, cited by Forsyth: "Mankind must put an end to war before war puts an end to mankind".
+  - Mae West: "It's not the men in my life, it's the life in my men" (Forsyth: chiasmus used almost as a pun).
+- **How:** take two key words in the message and swap their positions in the second half.
+- **Misuse:** a forced flip where the second half means nothing.
+
+### 7. Metonymy and synecdoche (Forsyth, ch. 28)
+- **What:** something connected to the thing (metonymy), or a part of it (synecdoche), stands in for the whole.
+- **Why it works:** the stand-in is more concrete and carries feeling; "the Crown" sounds grander than "the monarchy".
+- **Original examples:**
+  - Edward Bulwer-Lytton, *Richelieu*, 1839: "The pen is mightier than the sword" (writing vs. war).
+  - Shakespeare, *Julius Caesar*: "Friends, Romans, countrymen, lend me your ears" (ears for attention).
+  - "Pale hands I loved beside the Shalimar" (Laurence Hope, "Kashmiri Song", 1902), cited as synecdoche in reviews of Forsyth's book.
+  - Everyday ones: "the Crown", "Hollywood", "Wall Street", "Downing Street".
+- **How:** name the object that sits right next to the abstract idea.
+- **Misuse:** an object the reader doesn't connect with the idea.
+
+### 8. Paradox (Forsyth, ch. 23)
+- **What:** a line that sounds false or impossible but holds a truth.
+- **Why it works:** the contradiction stops the reader, and working it out makes them feel smart.
+- **Original examples:**
+  - Oscar Wilde, *Lady Windermere's Fan*, 1892: "In this world there are only two tragedies. One is not getting what one wants, and the other is getting it."
+  - Saatchi & Saatchi's 1979 Conservative poster: "Labour isn't working" (cited by Forsyth).
+  - "Life's a bitch and then you die" (cited by Forsyth).
+- **How:** present the thing the reader expects to be good as the cause of the problem, or the reverse.
+- **Misuse:** a contradiction that never resolves, which reads as nonsense.
+
+### 9. Personification
+- **What:** give a thing or idea human feelings or actions.
+- **Why it works:** we read people instinctively, so a thing that "waits", "wants" or "kills" is easier to feel.
+- **Original examples (public domain):**
+  - Shakespeare, *Romeo and Juliet*: "Arise, fair sun, and kill the envious moon".
+  - Emily Dickinson (published 1890): "Because I could not stop for Death, / He kindly stopped for me".
+  - Carl Sandburg, "Fog" (1916): "The fog comes / on little cat feet."
+- **How:** ask what the abstract thing would do if it were a person, and pick one verb.
+- **Misuse:** cute personification that adds feeling but no point.
+
+### 10. Chunk down to a scene (S. I. Hayakawa, *Language in Thought and Action*, 1939; the Heaths)
+- **What:** move down the ladder of abstraction until the reader can picture it.
+- **Why it works:** abstract words leave room to misread; concrete ones don't. The Heaths on Kennedy's goal: nobody could quibble about "man", "moon" or "decade".
+- **Original examples:**
+  - Hayakawa's ladder: "wealth", "asset", "farm asset", "livestock", "cow", then Bessie, one specific cow.
+  - Kennedy, 1961: land a man on the moon and return him safely before the decade is out. The Heaths rewrite it as a CEO would ("international leader in the space industry through maximum team-centered innovation...") to show what abstraction loses.
+  - Boeing's 727 goal, as told by the Heaths: seat 131 passengers, fly nonstop Miami to New York, and land on LaGuardia's Runway 4-22, which was under a mile long.
+- **How:** keep asking "for example?" until you reach something with a name, a number or a place.
+- **Misuse:** a scene so specific it only fits one reader.
+
+### Running the toolkit
+1. Write the core message in one plain sentence.
+2. Write one version per technique that fits; aim for 6-10.
+3. Check each against the core. If it makes a new claim, cut it or label it as a new angle.
+4. Fact-check every real-world comparison or number.
+5. Show the set with technique labels, best first, and recommend one.
+
 ## Step 1: Capture the voice
 
 The writing must sound like the person, not like you and not like a guru account.
@@ -647,6 +764,18 @@ Later rounds still missed:
 > Mine was my mom telling me my dad lost 5 pounds his first week washing dishes on a casino night shift.
 
 **Lessons:** pull the takeaway out of each moment instead of summarising it; write the subtext first; end on the turn; one moment per post; don't lean on one big number; short spoken endings beat explaining; a technique must carry the point, not decorate it.
+
+### Case 5: "say the same thing in different ways" (Nov 2026)
+
+**The request.** Remix "software is dead. Distribution is the moat" for tech founders.
+
+**What went wrong, in two rounds:**
+1. The first batch made new claims and new angles ("AI drained the moat", a Lovable stat, a question about a teenager rebuilding your product). Her verdict: "no, you should just say the same thing but in different ways… use analogies… search up more on this and then come up with ideas/ways/methods on how its done".
+2. The second batch named real techniques with named sources (Heaths, Luntz, Jobs, Forsyth), but illustrated each one with a line Claude wrote itself. Her verdict: "the examples you shared are bad, i want examples that the original authors have shared… real examples sourced, at least 3 for each."
+
+**Lessons:**
+- "Say the same thing" means the same claim in a new vehicle, not a new angle. Use the rephrasing toolkit above.
+- When you name or teach a technique, show the original authors' own examples (3+ each, with the source), never invented ones. Invented lines can still be offered as applications, labelled as such, after the real examples.
 
 ## Liked outputs: what the person went with
 
