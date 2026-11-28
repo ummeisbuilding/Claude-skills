@@ -1,0 +1,15 @@
+{
+  "name": "ummeisbuilding-skills",
+  "description": "Claude skills for ghostwriters and content teams, by Umme Habiba.",
+  "owner": {
+    "name": "Umme Habiba",
+    "url": "https://github.com/ummeisbuilding"
+  },
+  "plugins": [
+    {
+      "name": "content-forge",
+      "source": "./plugins/content-forge",
+      "description": "Scored content ideas for a client from 60 viral X post formats, then drafts that borrow the format without copying the words."
+    }
+  ]
+}
