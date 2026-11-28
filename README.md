@@ -1,11 +1,50 @@
 
 
-## How to install this(or any other) skill in Claude
+## How to install these skills
+
+### Content Forge: install from a link (no download)
+
+**Claude Code:** paste this into a Claude Code session:
+
+```
+/plugin install content-forge --marketplace ummeisbuilding/claude-skills
+```
+
+On an older Claude Code version, run these two lines instead:
+
+```
+/plugin marketplace add ummeisbuilding/claude-skills
+/plugin install content-forge@ummeisbuilding-skills
+```
+
+Then use it with `/content-forge:content-forge`, or just ask for content ideas for a client.
+
+**Claude (claude.ai or the desktop app):** go to **Customize > Plugins > Add > Add marketplace**, enter `ummeisbuilding/claude-skills`, then add **content-forge**. It also syncs to Claude Code if you're signed in with the same account.
+
+### Any skill: upload the ZIP
 
 1. Download the skill's ZIP from the [`zips`](zips) folder.
 2. In Claude, go to **Customize > Skills**.
 3. Click **+**, then **+ Create skill**, then **Upload a skill**.
 4. Upload the ZIP and turn the skill on.
+
+---
+
+## Content Forge
+
+**Install:** see [above](#content-forge-install-from-a-link-no-download) · **ZIP:** [`zips/content-forge.zip`](zips/content-forge.zip) · **Skill file:** [`plugins/content-forge/skills/content-forge/SKILL.md`](plugins/content-forge/skills/content-forge/SKILL.md)
+
+Turns proven viral X post formats into posts for a client. It works inside a client's project: it reads the client's brief and voice from there, suggests ideas built on formats from its library, scores them, drafts the ones you pick, and writes visual briefs.
+
+| Step | What it does | Your part |
+|---|---|---|
+| 1. Idea table | Ideas, each with the literal first line, the format it borrows, the original post, what changes, and fit scores | Pick the ones you want |
+| 2. Drafts | Full posts in the client's voice. Anything it can't find in the project shows up as `[NEEDS: ...]`, never made up | Fill the gaps |
+| 3. Visuals | HTML for tier lists, icebergs, charts and carousels, or a design brief for photos and video | Export or hand off |
+
+**What's inside:** 60 format families (tier lists, "{Famous name} on how to {outcome}" doc pages, launch videos, icebergs, resource dumps and more) pulled from 200 viral X posts. Each one comes with its template, slot questions, what must stay, what kills it, and links to the original posts.
+
+**Borrow the format, not the words.** Before showing you a draft, it checks the draft against the original post: no sentence, coined name or visual gets lifted. The method draws on Raymond Loewy's MAYA principle (via Derek Thompson's *Hit Makers*), Kirby Ferguson, James Webb Young, Paddy Galloway, Nicolas Cole and Dickie Bush, and Austin Kleon.
 
 ---
 
