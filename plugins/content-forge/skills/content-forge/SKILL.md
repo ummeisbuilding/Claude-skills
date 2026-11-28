@@ -7,11 +7,13 @@ description: "Generates scored content ideas for one client from a built-in libr
 
 Turns proven viral post formats into content for one client. It suggests ideas built on formats from the library at the bottom of this file, scores them, drafts the ones the user picks, and briefs any visuals. One client per run.
 
-The library holds 60 format families that Grok pulled from the user's X bookmarks (200 posts). Every format can be used for any client. Nothing in the library is tied to a specific client.
+The library holds 60 format families pulled from 200 viral X posts. Every format can be used for any client. Nothing in the library is tied to a specific client.
+
+**Works in Claude chat and Claude Code.** In Claude chat, the client's "project" is the Claude Project the chat is in (its instructions and files), and anything the user pastes or attaches. In Claude Code, it's the folder you're working in (for example `brief.md`, `voice.md`, past posts), plus anything the user pastes. Everything else below is the same in both.
 
 ## Step 0: Confirm the run
 
-- **Client.** Inside a client's project, that's the client. Don't ask. Outside a project, ask if the user hasn't named one. Never mix two clients' material in one run.
+- **Client.** Inside a client's project (a Claude Project in chat, or a client folder in Claude Code), that's the client. Don't ask. Outside a project, ask if the user hasn't named one. Never mix two clients' material in one run.
 - **Platform.** X or LinkedIn. If not given, use what the project says. If it doesn't say, ask.
 - **Number of ideas.** Default 10.
 - **Format.** If the user names a format (by name or number), use only that one.
@@ -21,15 +23,15 @@ The library holds 60 format families that Grok pulled from the user's X bookmark
 | Input | Where it comes from |
 |---|---|
 | **Format library** | Built in, at the bottom of this file |
-| **Client brief:** who they sell to, pain points, offers, proof, positioning, competitors, brand colours | The project's instructions and files |
-| **Voice:** rules, banned words, past posts | The project's instructions and files |
+| **Client brief:** who they sell to, pain points, offers, proof, positioning, competitors, brand colours | The project's instructions and files, or the client folder in Claude Code |
+| **Voice:** rules, banned words, past posts | The project's instructions and files, or the client folder in Claude Code |
 
 Read the project material before Step 1, then say in one line where the brief and voice came from.
 
 Don't try to judge what material the client has or doesn't have, and don't drop a format because you think the client can't do it. Use whatever the project gives you. Anything a draft needs that isn't there becomes `[NEEDS: …]`, and the user fills it in.
 
 - **No brief anywhere in the project:** ask for one before Step 1. Ideas without it are generic.
-- **No voice material:** Step 1 can run. Before drafting, say the drafts won't match the client's voice and offer to build a voice profile first (voice-emulator skill).
+- **No voice material:** Step 1 can run. Before drafting, say the drafts won't match the client's voice and offer to build a voice profile first from the client's past posts (or with a voice skill, if one is installed).
 - **Outside a project:** if you can't find the client's material, ask where it lives (Google Drive, Notion, a folder on their computer). Don't guess, and never use another client's material.
 
 ## Hard rules
@@ -88,7 +90,7 @@ Fix anything a check catches before showing the post. The checks report a clean 
 
 ## Step 3: Visual brief (only if the format needs one)
 
-- **Build it as HTML/SVG** for tier lists, icebergs, charts, cheat sheets, doc-page images and carousel cards. Make it self-contained at 1080×1350 (portrait or carousel) or 1080×1080, in the client's brand colours from the project. If there are none, ask; don't invent a palette. Headlines at least 48px at 1080 wide. Deliver it as a file the user can open and export.
+- **Build it as HTML/SVG** for tier lists, icebergs, charts, cheat sheets, doc-page images and carousel cards. Make it self-contained at 1080×1350 (portrait or carousel) or 1080×1080, in the client's brand colours from the project. If there are none, ask; don't invent a palette. Headlines at least 48px at 1080 wide. Deliver it as something the user can open and export: an artifact in Claude chat, an `.html` file in Claude Code.
 - **Write a design brief** for anything that needs photos, video or illustration: dimensions, exact copy per slide or scene, layout, the original post as a reference, and what to source vs create.
 - **Formats built on the client's own history** (years_progress, portfolio_dump, proof screenshots): never make fake assets. List exactly what to collect.
 
